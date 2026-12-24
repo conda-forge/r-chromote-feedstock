@@ -3,7 +3,7 @@
 
 package:
   name: r-chromote
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f6c0b0772021cdf0dba598390cf5514a362e277db67fea74b8840538e953c60d
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
